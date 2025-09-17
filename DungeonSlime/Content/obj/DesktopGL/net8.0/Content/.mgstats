@@ -1,0 +1,4 @@
+Source File,Dest File,Processor Type,Content Type,Source File Size,Dest File Size,Build Seconds
+"C:/Users/John/Documents/Game1/DungeonSlime/Content/images/atlas-definition.xml","C:\Users\John\Documents\Game1\DungeonSlime\Content\bin\DesktopGL\Content\images/atlas-definition.xml","CopyItem","File",919,919,0.0009994
+"C:/Users/John/Documents/Game1/DungeonSlime/Content/images/atlas.png","C:/Users/John/Documents/Game1/DungeonSlime/Content/bin/DesktopGL/Content/images/atlas.xnb","TextureProcessor","Texture2DContent",590,16469,0.0757206
+"C:/Users/John/Documents/Game1/DungeonSlime/Content/images/logo.png","C:/Users/John/Documents/Game1/DungeonSlime/Content/bin/DesktopGL/Content/images/logo.xnb","TextureProcessor","Texture2DContent",16734,311381,0.0825418
