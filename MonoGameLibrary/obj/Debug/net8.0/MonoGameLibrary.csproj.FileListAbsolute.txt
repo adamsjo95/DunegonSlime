@@ -10,3 +10,4 @@ C:\Users\John\Documents\Game1\MonoGameLibrary\obj\Debug\net8.0\MonoGameLibrary.d
 C:\Users\John\Documents\Game1\MonoGameLibrary\obj\Debug\net8.0\refint\MonoGameLibrary.dll
 C:\Users\John\Documents\Game1\MonoGameLibrary\obj\Debug\net8.0\MonoGameLibrary.pdb
 C:\Users\John\Documents\Game1\MonoGameLibrary\obj\Debug\net8.0\ref\MonoGameLibrary.dll
+C:\Users\John\Documents\Game1\MonoGameLibrary\obj\Debug\net8.0\MonoGameLibrary.sourcelink.json

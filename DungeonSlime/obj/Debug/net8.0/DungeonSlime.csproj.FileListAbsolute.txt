@@ -34,3 +34,4 @@ C:\Users\John\Documents\Game1\DungeonSlime\bin\Debug\net8.0\MonoGameLibrary.pdb
 C:\Users\John\Documents\Game1\DungeonSlime\bin\Debug\net8.0\Content\images\logo.xnb
 C:\Users\John\Documents\Game1\DungeonSlime\bin\Debug\net8.0\Content\images\atlas.xnb
 C:\Users\John\Documents\Game1\DungeonSlime\bin\Debug\net8.0\Content\images\atlas-definition.xml
+C:\Users\John\Documents\Game1\DungeonSlime\obj\Debug\net8.0\DungeonSlime.sourcelink.json

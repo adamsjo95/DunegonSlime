@@ -1,13 +1,15 @@
+using System;
 using Microsoft.Xna.Framework.Input;
 
 namespace MonoGameLibrary.Input;
 
-public class KeyboardInfo { 
+public class KeyboardInfo
+{
 
-/// <summary>
-/// Gets the state of keyboard input during the previous update cycle.
-/// </summary>
-public KeyboardState PreviousState { get; private set; }
+    /// <summary>
+    /// Gets the state of keyboard input during the previous update cycle.
+    /// </summary>
+    public KeyboardState PreviousState { get; private set; }
 
     /// <summary>
     /// Gets the state of keyboard input during the current input cycle
@@ -22,6 +24,16 @@ public KeyboardState PreviousState { get; private set; }
         PreviousState = new KeyboardState();
         CurrentState = Keyboard.GetState();
 
+    }
+
+    /// <summary>
+    /// Updates the state information about keyboard input.
+    /// </summary>
+
+    public void Update()
+    {
+        PreviousState = CurrentState;
+        CurrentState = Keyboard.GetState();
     }
 
     /// <summary>
@@ -44,6 +56,18 @@ public KeyboardState PreviousState { get; private set; }
         return CurrentState.IsKeyUp(key);
     }
 
+
+    /// <summary>
+    /// Returns a value that indicates if the specified key was just pressed on the current frame.
+    /// </summary>
+    /// <param name="key">The key to check.</param>
+    /// <returns>true if the specified key was just pressed on the current frame; otherwise, false.</returns>
+    public bool WasKeyJustPressed(Keys key)
+    {
+        return CurrentState.IsKeyDown(key) && PreviousState.IsKeyUp(key);
+    }
+
+
     /// <summary>
     /// Returns a value that indicates if the specified key was just released on the current frame.
     /// </summary>
@@ -53,4 +77,5 @@ public KeyboardState PreviousState { get; private set; }
     {
         return CurrentState.IsKeyUp(key) && PreviousState.IsKeyDown(key);
     }
+
 }
